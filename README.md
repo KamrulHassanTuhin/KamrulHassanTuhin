@@ -14,6 +14,17 @@ I started by helping diners find a restaurant in Porto on Google Maps. Five year
     <td align="center" valign="top" width="281"><h3><a href="#lead-generation-and-e-commerce">60% lower</a></h3><strong>Cost per qualified travel lead</strong><br><sub>Meta and YouTube · $5 to $2</sub></td>
     <td align="center" valign="top" width="281"><h3><a href="#lead-generation-and-e-commerce">1.5x → 2.3x</a></h3><strong>Footwear e-commerce ROAS</strong><br><sub>By the second month</sub></td>
   </tr>
+  <tr>
+    <td colspan="3" align="center"><strong>SEO performance</strong> &nbsp; · &nbsp; Dec 23, 2025 to Dec 22, 2026</td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="281"><h3>354,620</h3><strong>Organic search sessions</strong><br><sub>GA4 · 47 reporting properties</sub></td>
+    <td align="center" valign="top" width="281"><h3>295,159</h3><strong>Google Search clicks</strong><br><sub>Search Console · 45 websites</sub></td>
+    <td align="center" valign="top" width="281"><h3>13,013,780</h3><strong>Google Search impressions</strong><br><sub>2.27% click-through rate</sub></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center"><sub>Search Console coverage · 31 sites with a full year of data and 14 with partial history</sub></td>
+  </tr>
 </table>
 
 <p align="center">
