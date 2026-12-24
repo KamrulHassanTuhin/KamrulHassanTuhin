@@ -2,7 +2,7 @@
 
 I started in local SEO in 2021, helping people find a restaurant in Porto. Today I lead search and paid media projects and build AI tools for content teams.
 
-Before I recommend a bigger budget, I ask **which campaigns brought in customers?**
+Before I recommend a bigger budget, I check **which campaigns led to bookings and paid orders**.
 
 [LinkedIn](https://uk.linkedin.com/in/digital-marketing-strategies-kamrul-hassan) &nbsp; · &nbsp; [Digital Wit](https://digitalwit.xyz/) &nbsp; · &nbsp; [My repositories](https://github.com/KamrulHassanTuhin?tab=repositories)
 
@@ -28,14 +28,14 @@ Before I recommend a bigger budget, I ask **which campaigns brought in customers
 <details>
 <summary><strong>How I compared ticket campaigns across cities</strong></summary>
 
-A cost-per-purchase report told us what each order cost to acquire. It left out the value of the tickets in that order. I added purchase value beside ad spend for each city, then compared campaigns using the same attribution window. I reported total ticket sales separately from purchases attributed to ads.
+A cost-per-purchase report told us what each order cost to acquire. It left out how much each order was worth. I added purchase value beside ad spend for each city, then compared campaigns using the same attribution window. I reported total ticket sales separately from purchases attributed to ads.
 
 </details>
 
 <details>
 <summary><strong>What I checked when a software campaign showed checkouts but no sales data</strong></summary>
 
-The ads report showed people starting checkout, but the purchase fields were blank. I asked for a completed payment we could trace and worked with developers to review browser and server events. That gave us a way to investigate whether buyers dropped off or the tracking missed a sale.
+The ads report showed people starting checkout, but the purchase fields were blank. I requested a confirmed payment to trace and asked developers to review browser and server events. That gave us a way to investigate whether buyers dropped off or the tracking missed a sale.
 
 </details>
 
@@ -50,4 +50,10 @@ I separate taps on the phone number from calls that reached the business. Then I
 
 I studied marketing at Hechi University and trained digital marketing instructors in Bangladesh. Teaching still shapes the briefs I write. A writer should know what decision a page helps someone make, and a developer should be able to reproduce a tracking issue.
 
-I joined **Axis Consulting** as a Digital Marketing Strategist in October 2024, became a Senior Digital Marketing Strategist in August 2025 and took on the Growth Marketing Manager role in April 2026. At **Nexiby**, I’ve also worked on acquiring and retaining customers for software products.
+**Career progression at Axis Consulting**
+
+- **Apr 2026** · Growth Marketing Manager
+- **Aug 2025** · Senior Digital Marketing Strategist
+- **Oct 2024** · Digital Marketing Strategist
+
+At **Nexiby**, I’ve also worked on acquiring and retaining customers for software products.
