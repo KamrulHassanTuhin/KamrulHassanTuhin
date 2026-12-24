@@ -195,4 +195,12 @@ I cut the cost per Meta-attributed purchase by **45.9%** while spending **2.1% l
 
 ## <img src="./assets/growth-mark.svg" width="24" height="21" alt=""> What I’m working on now
 
-I’m building tools for **AI search, SaaS growth and marketing automation**. I’m especially interested in tracing a search or an ad click to a booked job, a paid order or a new subscriber.
+I build **omnichannel marketing systems** for SaaS companies, B2B and B2C brands, e-commerce and service-based businesses.
+
+I bring together **go-to-market strategy, SEO, AI search, paid media, CRO, lifecycle marketing and CRM automation** to help businesses acquire customers, improve retention and grow revenue.
+
+My current focus is using AI, automation and revenue attribution to make growth more predictable and scalable.
+
+**Launching a product, scaling a service business, or expanding into a new market?**
+
+[Let’s connect on LinkedIn](https://www.linkedin.com/in/digital-marketing-strategies-kamrul-hassan/). Tell me what you’re building. I’d love to explore how I can help you grow.
