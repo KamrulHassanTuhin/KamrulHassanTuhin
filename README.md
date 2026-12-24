@@ -107,30 +107,62 @@ I cut the cost per Meta-attributed purchase by **45.9%** while spending **2.1% l
     <tr><th align="left" width="96">Year</th><th align="left" width="749">Milestone</th></tr>
   </thead>
   <tbody>
-    <tr><td align="left" valign="top"><strong>2021</strong></td><td align="left" valign="top"><strong>Portugal</strong> · I led SEO for Sabores Do Kebab in Porto, combining Google Maps with paid social and display ads for new restaurant locations.</td></tr>
-    <tr><td align="left" valign="top"><strong>2022</strong></td><td align="left" valign="top"><strong>Sweden and China</strong> · I managed SEO for Ebutiks.com and spent seven months on-site in China as <strong>Digital Marketing Manager at Shanghai Mislier Pump Industry</strong>, starting in November.</td></tr>
-    <tr><td align="left" valign="top"><strong>2023</strong></td><td align="left" valign="top"><strong>Education and e-commerce</strong> · I earned my bachelor’s degree in marketing from Hechi University in China, started teaching digital marketing in Bangladesh and ran footwear campaigns.</td></tr>
-    <tr><td align="left" valign="top"><strong>2024</strong></td><td align="left" valign="top"><strong>Government training and consulting</strong> · As a <strong>Lead Trainer</strong>, I trained instructors for a youth employment program involving <strong>two ministries in Bangladesh</strong>. In October, I joined Axis Consulting and Nexiby.</td></tr>
-    <tr><td align="left" valign="top"><strong>2025</strong></td><td align="left" valign="top"><strong>SEO leadership</strong> · In August, I became Senior Digital Marketing Strategist at Axis. I led SEO across <strong>seven client accounts</strong>, setting weekly priorities for writers and developers.</td></tr>
-    <tr><td align="left" valign="top"><strong>2026</strong></td><td align="left" valign="top"><strong>Growth leadership</strong> · In April, I became <strong>Growth Marketing Manager at Axis Consulting</strong>, my second promotion in 18 months. That same month, I became <strong>Digital Marketing Manager at Nexiby</strong>.</td></tr>
-  </tbody>
-</table>
-
-### View my latest projects by month
-
-<table>
-  <thead>
-    <tr><th align="left" width="159">Month</th><th align="left" width="686">Work</th></tr>
-  </thead>
-  <tbody>
-    <tr><td align="left" valign="top"><strong>February</strong></td><td align="left" valign="top">I investigated missing ticket purchases in Google Ads and identified a missing conversion tag and Conversion Linker in Google Tag Manager.</td></tr>
-    <tr><td align="left" valign="top"><strong>March</strong></td><td align="left" valign="top">I built <strong>Content Machine</strong> to bring research, drafting and editorial checks into one Python workflow.</td></tr>
-    <tr><td align="left" valign="top"><strong>April</strong></td><td align="left" valign="top">I took on growth strategy at Axis and SaaS marketing at Nexiby, coordinating SEO, paid media, design and development.</td></tr>
-    <tr><td align="left" valign="top"><strong>May</strong></td><td align="left" valign="top">I built custom <strong>Model Context Protocol (MCP)</strong> integrations to connect Google Search Console with Claude for technical SEO investigations.</td></tr>
-    <tr><td align="left" valign="top"><strong>June</strong></td><td align="left" valign="top">I delivered a <strong>90-day performance review</strong> for a skincare brand covering Shopify, organic search, paid social and Klaviyo email campaigns.</td></tr>
-    <tr><td align="left" valign="top"><strong>July</strong></td><td align="left" valign="top">I benchmarked <strong>seven competitors</strong> and wrote a <strong>46-page Canadian market-entry strategy</strong> for an AI SaaS product. My <strong>90-day roadmap</strong> covered positioning, acquisition, onboarding, product-led growth and retention. I also built <strong>Nova Content Studio</strong>.</td></tr>
-    <tr><td align="left" valign="top"><strong>September to November</strong></td><td align="left" valign="top">I ran seasonal event campaigns and added city-level purchase value to my ad reports.</td></tr>
-    <tr><td align="left" valign="top"><strong>November to December</strong></td><td align="left" valign="top">I worked with developers to investigate duplicate ticket purchase events and missing SaaS checkout data. I also reviewed Google Ads, Local Services Ads, Google Business Profile and GA4 data to identify which calls needed a CRM booking check.</td></tr>
+    <tr>
+      <td align="left" valign="top"><strong>2021</strong></td>
+      <td align="left" valign="top">
+        <strong>Portugal</strong> · In October, I began leading SEO for <strong>Sabores Do Kebab</strong> in Porto. I used Google Maps to help diners find new restaurant locations and ran Facebook, Instagram and Google Display ads to promote each opening.
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="top"><strong>2022</strong></td>
+      <td align="left" valign="top">
+        <strong>Sweden and China</strong> · In March, I joined <strong>Ebutiks.com</strong> as an SEO Executive, managing on-page and off-page SEO for a Swedish online store. I also completed market research training at Lighten Trading Co. Ltd in China.<br><br>In November, I became <strong>Digital Marketing Manager at Shanghai Mislier Pump Industry</strong>. I spent seven months on-site in Shanghai running SEO and paid campaigns for industrial pumps.
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="top"><strong>2023</strong></td>
+      <td align="left" valign="top">
+        <strong>Education and e-commerce</strong> · I earned my bachelor’s degree in marketing from <strong>Hechi University</strong> in China. In May, I joined <strong>E-Learning and Earning Ltd</strong> to teach digital marketing and freelancing in Bangladesh. I became Local Director at JCI Dhaka Elite in August.<br><br>In September, I began testing audiences, creative and budgets for a footwear brand. By my second month, I’d helped raise ROAS from <strong>1.5x to 2.3x</strong>.
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="top"><strong>2024</strong></td>
+      <td align="left" valign="top">
+        <strong>Government training and consulting</strong> · From January through June, I trained digital marketing instructors as a <strong>Lead Trainer</strong> for a youth employment program involving <strong>two ministries in Bangladesh</strong>.<br><br>In October, I joined <strong>Axis Consulting</strong> as a Digital Marketing Strategist and began working on digital strategy at <strong>Nexiby</strong>. I also became Digital Marketing Manager at <strong>Dominant Group</strong>, where I led real estate advertising and local SEO.
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="top"><strong>2025</strong></td>
+      <td align="left" valign="top">
+        <strong>SEO leadership</strong> · In August, I became <strong>Senior Digital Marketing Strategist at Axis Consulting</strong>. I led SEO across <strong>seven client accounts</strong>, turning technical audits and search queries into weekly priorities for writers and developers.<br><br>At <strong>Digital Wit</strong>, I cut the cost per qualified travel lead from <strong>$5 to $2</strong> across Meta and YouTube. For a UK solar campaign, I tested audiences and ad creative to bring the cost per installation inquiry down from <strong>£70–£90 to £20–£25</strong>.
+      </td>
+    </tr>
+    <tr>
+      <td align="left" valign="top"><strong>2026</strong></td>
+      <td align="left" valign="top">
+        <strong>Growth leadership</strong> · In April, I became <strong>Growth Marketing Manager at Axis Consulting</strong>, my second promotion in 18 months. That same month, I became <strong>Digital Marketing Manager at Nexiby</strong>.
+        <h3>View my latest projects by month</h3>
+        <table>
+          <thead>
+            <tr><th align="left" width="119">Month</th><th align="left" width="603">Work</th></tr>
+          </thead>
+          <tbody>
+            <tr><td align="left" valign="top"><strong>January</strong></td><td align="left" valign="top">I compared competing guides on business credit lines and flagged where a draft needed local sources, examples and clearer answers for small business owners.</td></tr>
+            <tr><td align="left" valign="top"><strong>February</strong></td><td align="left" valign="top">I investigated missing ticket purchases in Google Ads and identified a missing conversion tag and Conversion Linker in Google Tag Manager.</td></tr>
+            <tr><td align="left" valign="top"><strong>March</strong></td><td align="left" valign="top">I built <strong>Content Machine</strong> to bring research, drafting and editorial checks into one Python workflow.</td></tr>
+            <tr><td align="left" valign="top"><strong>April</strong></td><td align="left" valign="top">I took on growth strategy at Axis and SaaS marketing at Nexiby, coordinating SEO, paid media, design and development.</td></tr>
+            <tr><td align="left" valign="top"><strong>May</strong></td><td align="left" valign="top">I built custom <strong>Model Context Protocol (MCP)</strong> integrations to connect Google Search Console with Claude for technical SEO investigations.</td></tr>
+            <tr><td align="left" valign="top"><strong>June</strong></td><td align="left" valign="top">I delivered a <strong>90-day performance review</strong> for a skincare brand covering Shopify, organic search, paid social and Klaviyo email campaigns.</td></tr>
+            <tr><td align="left" valign="top"><strong>July</strong></td><td align="left" valign="top">I benchmarked <strong>seven competitors</strong> and wrote a <strong>46-page Canadian market-entry strategy</strong> for an AI SaaS product. My <strong>90-day roadmap</strong> covered positioning, acquisition, onboarding, product-led growth and retention. I also built <strong>Nova Content Studio</strong>.</td></tr>
+            <tr><td align="left" valign="top"><strong>August</strong></td><td align="left" valign="top">I coordinated event listings, redirects and metadata updates during the migration of a multi-city ticketing website.</td></tr>
+            <tr><td align="left" valign="top"><strong>September</strong></td><td align="left" valign="top">I connected <strong>Eventbrite</strong> to two <strong>Mailchimp</strong> audiences so Halloween subscribers and general event subscribers received separate campaigns.</td></tr>
+            <tr><td align="left" valign="top"><strong>October</strong></td><td align="left" valign="top">I ran seasonal event campaigns and added city-level purchase value to my ad reports.</td></tr>
+            <tr><td align="left" valign="top"><strong>November</strong></td><td align="left" valign="top">I worked with developers to investigate duplicate ticket purchase events and missing SaaS checkout data. I requested a confirmed purchase so I could trace the transaction through the checkout flow.</td></tr>
+            <tr><td align="left" valign="top"><strong>December</strong></td><td align="left" valign="top">I reviewed Google Ads, Local Services Ads, Google Business Profile and GA4 data to identify which calls needed a CRM booking check.</td></tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
   </tbody>
 </table>
 
