@@ -1,12 +1,12 @@
-<img src="./assets/hero.svg" width="100%" alt="Hi, I’m Kamrul Hassan, a Growth Marketing Manager.">
+<img src="./assets/kamrul-hassan.png" width="100%" alt="Kamrul Hassan, Growth Marketing Manager">
 
-I started in local SEO in 2021, helping people find a restaurant in Porto. Today I lead search and paid media projects and build AI tools for content teams.
+I lead growth marketing at **Axis Consulting** and manage digital marketing for software products at **Nexiby**. I plan search and paid campaigns, build tools for content teams and work with developers to trace leads and orders back to their source.
 
-Before I recommend a bigger budget, I check **which campaigns led to bookings and paid orders**.
+A single ticket and a group booking both count as one purchase. That’s why I added **purchase value by city** to an event team’s ad report. The team could compare the ticket sales Meta attributed to each city with what we spent there before deciding where to invest next.
 
-[LinkedIn](https://uk.linkedin.com/in/digital-marketing-strategies-kamrul-hassan) &nbsp; · &nbsp; [Digital Wit](https://digitalwit.xyz/) &nbsp; · &nbsp; [My repositories](https://github.com/KamrulHassanTuhin?tab=repositories)
+[LinkedIn](https://uk.linkedin.com/in/digital-marketing-strategies-kamrul-hassan) &nbsp; · &nbsp; [Digital Wit](https://digitalwit.xyz/) &nbsp; · &nbsp; [GitHub projects](https://github.com/KamrulHassanTuhin?tab=repositories)
 
-### Featured projects
+### Projects on GitHub
 
 <p align="center">
   <a href="https://github.com/KamrulHassanTuhin/content-machine"><img src="./assets/content.svg" width="400" alt="Content Machine. A Python workflow for research, writing, internal links and SEO quality checks."></a>
@@ -14,46 +14,42 @@ Before I recommend a bigger budget, I check **which campaigns led to bookings an
   <a href="https://github.com/KamrulHassanTuhin/Social-Media-Automation"><img src="./assets/studio.svg" width="400" alt="Nova Content Studio. A prototype for reviewing social posts, approving drafts and scheduling content."></a>
 </p>
 
-### How I work
+**[Content Machine](https://github.com/KamrulHassanTuhin/content-machine/tree/main/agents)** brings together **21 Python modules** for research, drafting and editorial review. I built checks for duplicates, internal links and outdated information. The [review code](https://github.com/KamrulHassanTuhin/content-machine/blob/main/agents/ag15_quality_gate.py) scores each draft and flags articles that need another pass.
 
-| Focus | What I do | Tools |
-| --- | --- | --- |
-| Search | Turn search queries into page briefs and work with developers on indexing and redirects. | Search Console, SE Ranking |
-| Paid media | Compare acquisition costs with ticket sales, qualified inquiries and booked work. | Google Ads, Meta Ads, Local Services Ads |
-| Measurement | Test form, call and purchase events against CRM and payment records. | GA4, Google Tag Manager, Looker Studio |
-| Automation | Connect Search Console to AI tools for SEO reviews, route leads and flag duplicates. | Python, Pipedrive, Zapier, Mailchimp |
+**[Nova Content Studio](https://github.com/KamrulHassanTuhin/Social-Media-Automation)** is a prototype I built for reviewing and scheduling social posts. It keeps track of which version a reviewer approved. The [publishing workflow](https://github.com/KamrulHassanTuhin/Social-Media-Automation/blob/main/docs/architecture/implementation-status.md) supports dry runs and checks whether a channel already received the post before retrying.
 
-### Field notes
+### My work since 2021
+
+| Year | Milestone |
+| --- | --- |
+| **2021** | **Local search.** I led SEO for restaurant branches in Porto, combining Google Maps visibility with paid social and display ads. |
+| **2022** | **International campaigns.** I worked on SEO for a Swedish online store and managed search and paid campaigns for an industrial pump manufacturer in China. |
+| **2023** | **Teaching.** I started teaching digital marketing and freelancing in Bangladesh. The following year, I trained other instructors. |
+| **2024** | **Lead generation.** I joined Axis Consulting in October as a Digital Marketing Strategist. I mapped out landing pages and tested the handoff from Facebook lead forms to Zapier. |
+| **2025** | **SEO team leadership.** In August, I became Senior Digital Marketing Strategist. I turned technical audits and search queries into weekly briefs for writers and developers across seven SEO accounts. |
+| **2026** | **Growth and automation.** I became Growth Marketing Manager in April. I connected Search Console to Claude for technical SEO reviews and linked Eventbrite to separate Mailchimp audiences for seasonal campaigns. |
+
+I also founded **Digital Wit**, **Digital Wit Academy** and **Brandloomer**. I studied marketing at Hechi University.
+
+### Inside my campaign reviews
 
 <details>
-<summary><strong>How I compared ticket campaigns across cities</strong></summary>
+<summary><strong>When search clicks rose but visits barely moved</strong></summary>
 
-A cost-per-purchase report told us what each order cost to acquire. It left out how much each order was worth. I added purchase value beside ad spend for each city, then compared campaigns using the same attribution window. I reported total ticket sales separately from purchases attributed to ads.
+A single day accounted for much of a monthly increase in Search Console clicks. GA4 showed little change in organic visits. I flagged the date in the report and kept the original totals visible. To investigate, I compare queries, pages and locations for that day, then check whether analytics tags fired on the landing pages.
 
 </details>
 
 <details>
-<summary><strong>What I checked when a software campaign showed checkouts but no sales data</strong></summary>
+<summary><strong>When a software checkout had no purchase data</strong></summary>
 
-The ads report showed people starting checkout, but the purchase fields were blank. I requested a confirmed payment to trace and asked developers to review browser and server events. That gave us a way to investigate whether buyers dropped off or the tracking missed a sale.
+The ad platform showed people starting checkout, but the purchase fields were blank. I asked for a confirmed payment we could trace and assigned a review of browser and server events. Matching the order ID across those records would tell us whether the payment reached the reporting tools.
 
 </details>
 
 <details>
-<summary><strong>How I follow a local service lead from a call to a booking</strong></summary>
+<summary><strong>How I check whether a phone lead became a job</strong></summary>
 
-I separate taps on the phone number from calls that reached the business. Then I check which calls were answered, which were for a service the team offered and which led to a booked visit. If the booking record is missing, I leave that outcome open.
+A customer can call twice and book one repair. I keep phone taps, charged leads and answered calls separate, then look for a matching appointment in the booking system. To report revenue, I look for a paid invoice.
 
 </details>
-
-### My path into growth marketing
-
-I studied marketing at Hechi University and trained digital marketing instructors in Bangladesh. Teaching still shapes the briefs I write. A writer should know what decision a page helps someone make, and a developer should be able to reproduce a tracking issue.
-
-**Career progression at Axis Consulting**
-
-- **Apr 2026** · Growth Marketing Manager
-- **Aug 2025** · Senior Digital Marketing Strategist
-- **Oct 2024** · Digital Marketing Strategist
-
-At **Nexiby**, I’ve also worked on acquiring and retaining customers for software products.
