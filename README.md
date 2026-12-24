@@ -4,9 +4,11 @@
   <strong>AI Search &nbsp; · &nbsp; Performance Marketing &nbsp; · &nbsp; Marketing Automation</strong>
 </p>
 
-I lead growth marketing at **Axis Consulting** and manage SaaS marketing at **Nexiby**. Across multiple clients, I’ve helped generate **$1M+ in revenue**.
+I lead growth marketing at **Axis Consulting** and SaaS marketing at **Nexiby**. Over the past five years, I’ve helped generate **$1M+ in client revenue**, founded three businesses, and built AI-powered marketing tools.
 
-I started by helping diners find a restaurant in Porto on Google Maps. Five years later, I was running ads for Halloween events across **149 US cities** and comparing ticket revenue with ad spend in each market.
+My journey started with local SEO for a restaurant in Porto, Portugal. Five years later, I was managing nationwide marketing campaigns across **149 US cities**, connecting advertising, organic search, automation and revenue attribution.
+
+Today, I work at the intersection of **growth strategy, AI search and marketing technology**, building systems that help businesses acquire customers, measure performance and grow profitably.
 
 <table>
   <tr>
